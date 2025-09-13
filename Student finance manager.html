@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Finance Manager</title>
+  <style>
+    :root{
+      --bg:#0d1117;
+      --card:#161b22;
+      --muted:#a9b4d0;
+      --accent1:#3b82f6;
+      --accent2:#10b981;
+      --accent3:#f59e0b;
+      --accent4:#ef4444;
+      --radius:16px;
+      font-family:'Poppins',sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:#e6eef8;line-height:1.6}
+    header{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;background:#111827;position:sticky;top:0;z-index:50}
+    .logo{font-size:20px;font-weight:800;background:linear-gradient(90deg,var(--accent1),var(--accent2));-webkit-background-clip:text;color:transparent}
+    nav a{margin:0 10px;color:var(--muted);font-weight:600;text-decoration:none}
+    nav a:hover{color:#fff}
+    .wrap{max-width:1200px;margin:auto;padding:24px}
+    section{margin:40px 0}
+    .section-title{text-align:center;font-size:26px;font-weight:700;margin-bottom:20px;background:linear-gradient(90deg,var(--accent1),var(--accent2));-webkit-background-clip:text;color:transparent}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+    .card{background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:0 8px 24px rgba(0,0,0,0.6);transition:.3s}
+    .card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,0.7)}
+    .card h3{margin-bottom:8px;color:#fff}
+    .card p{color:var(--muted);font-size:14px}
+    .chat{background:linear-gradient(135deg,rgba(59,130,246,0.1),rgba(16,185,129,0.1));padding:20px;border-radius:var(--radius);box-shadow:0 8px 30px rgba(0,0,0,0.7)}
+    .messages{height:200px;overflow-y:auto;padding:10px;background:rgba(255,255,255,0.02);border-radius:10px;margin-bottom:10px}
+    .input{display:flex;gap:8px}
+    .input input{flex:1;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.05);color:white}
+    .btn{background:linear-gradient(90deg,var(--accent1),var(--accent2));padding:10px 16px;border:none;border-radius:12px;color:white;font-weight:600;cursor:pointer;transition:.3s}
+    .btn:hover{transform:scale(1.05)}
+    footer{text-align:center;color:var(--muted);font-size:14px;margin:40px 0}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Student Finance Manager</div>
+    <nav>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#expenses">Expenses</a>
+      <a href="#budgets">Budgets</a>
+      <a href="#goals">Goals</a>
+      <a href="#scholarships">Scholarships</a>
+      <a href="#community">Community</a>
+      <a href="#coach">AI Coach</a>
+    </nav>
+  </header>
+
+  <div class="wrap">
+    <section id="dashboard">
+      <div class="section-title">Home Dashboard</div>
+      <div class="grid">
+        <div class="card"><h3>Balance</h3><p>Your current savings and cash flow overview.</p></div>
+        <div class="card"><h3>Quick Tips</h3><p>“Cut $10 from coffee this week to save $40/month.”</p></div>
+        <div class="card"><h3>Motivation</h3><p>“Keep going! You’ve logged 5 days in a row 🎉”</p></div>
+      </div>
+    </section>
+
+    <section id="expenses">
+      <div class="section-title">Expenses</div>
+      <div class="grid">
+        <div class="card"><h3>Spending Heatmap</h3><p>Visualize on which days you spend the most.</p></div>
+        <div class="card"><h3>Categories</h3><p>🍕 Food, 🎬 Entertainment, 🚌 Transport, 📚 Textbooks.</p></div>
+      </div>
+    </section>
+
+    <section id="budgets">
+      <div class="section-title">Budgets</div>
+      <div class="grid">
+        <div class="card"><h3>Set Limits</h3><p>Define budgets per category and get smart alerts.</p></div>
+        <div class="card"><h3>Smart Suggestions</h3><p>Adjust goals with drag-and-drop for savings.</p></div>
+      </div>
+    </section>
+
+    <section id="goals">
+      <div class="section-title">Goals & Gamification</div>
+      <div class="grid">
+        <div class="card"><h3>Savings Goals</h3><p>Track progress bars for trips, laptops, or events.</p></div>
+        <div class="card"><h3>Challenges</h3><p>Join “No Coffee Week” and earn badges.</p></div>
+        <div class="card"><h3>Leaderboard</h3><p>Compete with friends who saves more.</p></div>
+      </div>
+    </section>
+
+    <section id="scholarships">
+      <div class="section-title">Scholarships & Resources</div>
+      <div class="grid">
+        <div class="card"><h3>Scholarship Tracker</h3><p>Never miss application deadlines again.</p></div>
+        <div class="card"><h3>Textbook Resale</h3><p>Track buy/sell activity for textbooks.</p></div>
+        <div class="card"><h3>Meal Planner</h3><p>Compare home cooking vs. dining out costs.</p></div>
+      </div>
+    </section>
+
+    <section id="community">
+      <div class="section-title">Community & Collaboration</div>
+      <div class="grid">
+        <div class="card"><h3>Roommate Splitter</h3><p>Share and auto-split rent and bills.</p></div>
+        <div class="card"><h3>Group Trips</h3><p>Pool money with friends for events.</p></div>
+        <div class="card"><h3>Shared Goals</h3><p>Save together for concerts or charity drives.</p></div>
+      </div>
+    </section>
+
+    <section id="coach">
+      <div class="section-title">AI Finance Buddy</div>
+      <div class="chat">
+        <div class="messages" id="messages">
+          <div style="color:var(--muted)">Try asking: “How much did I spend on food last week?”</div>
+        </div>
+        <div class="input">
+          <input id="query" placeholder="Ask me anything about your finances..."/>
+          <button class="btn" id="send">Send</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Student Finance Manager — Decorative Prototype
+    </footer>
+  </div>
+
+  <script>
+    const messages=document.getElementById('messages');
+    const query=document.getElementById('query');
+    const send=document.getElementById('send');
+
+    function addMsg(who,text){
+      const el=document.createElement('div');
+      el.style.margin='6px 0';
+      el.innerHTML='<strong>'+who+':</strong> <span style="color:var(--muted)">'+text+'</span>';
+      messages.appendChild(el);
+      messages.scrollTop=messages.scrollHeight;
+    }
+
+    async function callAI(prompt){
+      // Placeholder for real API call (e.g., OpenAI API)
+      // Here we simulate an AI response
+      return new Promise(resolve=>{
+        setTimeout(()=>{
+          resolve("Here’s a smart suggestion based on your query: '"+prompt+"' — Try reducing eating out by 10% to save money.");
+        },1000);
+      });
+    }
+
+    send.onclick=async()=>{
+      if(!query.value.trim()) return;
+      addMsg('You',query.value);
+      const userPrompt=query.value;
+      query.value='';
+      const response=await callAI(userPrompt);
+      addMsg('AI Coach',response);
+    }
+  </script>
+</body>
+</html>
